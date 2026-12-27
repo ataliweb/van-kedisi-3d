@@ -1,0 +1,11 @@
+{
+  "name": "van-kedisi-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tamamen kodla modellenmiş, tüylü ve canlandırmalı 3D Van kedisi maskotu (three.js)",
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node build.mjs && node --check script.js"
+  }
+}
