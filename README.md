@@ -2,7 +2,7 @@
 
 Tüylü, canlandırmalı ve size bakan bir 3D maskot. Hazır model dosyası yok: kedinin tamamı three.js ile kodda çiziliyor.
 
-[English](README.en.md)
+**[Canlı demo](https://ataliweb.github.io/van-kedisi-3d/)** · [English](README.en.md)
 
 ![Zümrüt ceketli Van kedisi](docs/on.png)
 

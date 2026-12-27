@@ -2,7 +2,7 @@
 
 A furry, animated 3D mascot that looks back at you. There is no model file: the whole cat is built in code with three.js.
 
-[Türkçe](README.md)
+**[Live demo](https://ataliweb.github.io/van-kedisi-3d/)** · [Türkçe](README.md)
 
 ![Van cat in an emerald jacket](docs/on.png)
 
